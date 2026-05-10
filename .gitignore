@@ -3,8 +3,11 @@
 node_modules/
 bin/
 tmp/
-.env
 jwt.txt
-.vscode/
 ops/veltrix-keys.json
 ops/p2p-node-key.txt
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
